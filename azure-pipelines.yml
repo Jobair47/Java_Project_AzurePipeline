@@ -22,3 +22,7 @@ steps:
   inputs:
     targetType: 'inline'
     script: 'scp /home/azureuser/myagent/_work/1/s/webapp/target/webapp.war azureuser@20.46.245.190:/var/lib/tomcat10/webapps/qaapp.war'
+- task: Bash@3
+  inputs:
+    targetType: 'inline'
+    script: 'git clone https://github.com/Jobair47/FunctionTesting.git'
